@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem \"c:\\\\git-personal\\\\aboutme\")",
+      "Bash(Select-Object Name, LastWriteTime)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --app --no-src-dir --import-alias \"@/*\" --eslint --turbopack)",
+      "Bash(npm --version)",
+      "Bash(nvm list *)",
+      "Bash(nvm --version)",
+      "Bash(npm install *)"
+    ]
+  }
+}
